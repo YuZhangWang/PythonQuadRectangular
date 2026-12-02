@@ -30,7 +30,7 @@
 | 原始目录 | `Python/05QuadRectangular` |
 | 早期聚合仓库 | [`Python-Demo`](https://github.com/YuZhangWang/Python-Demo) |
 | 独立仓库 | [`PythonQuadRectangular`](https://github.com/YuZhangWang/PythonQuadRectangular) |
-| 配套博客 | [Quad Rectangular](https://yuzhang.wang/project-python-quad-rectangular/) |
+| 配套博客 | [Quad Rectangular](https://yuzhang.wang/310-python-quad-rectangular/) |
 
 ## 目录结构
 
@@ -134,7 +134,7 @@ turtle.right(90)
 
 ## 相关文章
 
-- 博客文章：[Quad Rectangular](https://yuzhang.wang/project-python-quad-rectangular/)
+- 博客文章：[Quad Rectangular](https://yuzhang.wang/310-python-quad-rectangular/)
 - GitHub 仓库：[PythonQuadRectangular](https://github.com/YuZhangWang/PythonQuadRectangular)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
